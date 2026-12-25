@@ -22,6 +22,12 @@ jobs:
         with:
           python-version: '3.12'
       - run: python3 -m pip install --quiet numpy scipy
+      - name: Cones over two rays by quadrature, with controls
+        run: ./run_and_check.sh python3 cone12.py
+      - name: Six rays, with controls
+        run: ./run_and_check.sh python3 q12.py
+      - name: Cones from the differential equations, with controls
+        run: ./run_and_check.sh python3 cones1.py
       - name: Exact half-disc and corners, with controls
         run: ./run_and_check.sh python3 half_disc_and_corner.py
       - name: What the brackets imply, in fractions, with controls

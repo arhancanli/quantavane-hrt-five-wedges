@@ -1,0 +1,12 @@
+right angle: E = 0.73629
+ok      E at the right angle is 0.73629, the constant E_0 of Section 6
+ok      theta decreases in E, zeta increases in e: one cone for each c
+range of c: from -5.43e+04 to 0.998204
+ok      both branches meet at c = -1 with the slope 1/pi
+ok      (C4) for |c| < 1, both laws, strict on the grid
+ok      (C4) for c < -1, both laws, strict on the grid
+ok      control: E replaced by (pi - theta)/pi, right to leading order at c = -1, breaks the law on the left
+ok      control: e replaced by zeta/pi breaks the law on the left for c < -1
+W next to the right angle: from W' -0.47038, directly -0.47038
+ok      both ways to W agree
+RESULT ALL CHECKS PASSED
