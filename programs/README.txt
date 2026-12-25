@@ -1,4 +1,4 @@
-Programs for "The cyclic entropy inequality for five wedges of a disc at different times: a conditional proof".
+Programs for "The cyclic entropy inequality for five wedges of a disc at different times".
 Python 3.9 or newer, numpy and scipy.  Run from this folder, cone12.py before q12.py:
     ./run_and_check.sh python3 cone12.py
     ./run_and_check.sh python3 q12.py
@@ -30,4 +30,4 @@ which_inequalities.py     Section 7: the cyclic inequality is the sum of five br
                           plane do not follow in any of the 144 tested cases.  Exact fractions; a floating-point linear program only proposes the lists of numbers.
                           Controls: no list is found where the inequality follows; with half the coefficient it no longer follows.
 output/                   the lines that the programs printed on 25 December 2026
-disc_table.py finds extremal surfaces for s = 1 in floating point.  No program tests the spaces K_s with s < 1 or Theorems G and H.
+disc_table.py finds extremal surfaces for s = 1 in floating point.  No program in this folder tests the spaces K_s with s < 1 or Theorems G, H, K, Q and V.
