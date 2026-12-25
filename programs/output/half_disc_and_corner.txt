@@ -1,0 +1,17 @@
+half-disc: w0 = 1.390013, E0 = 0.736290, slope of the bracket at x = 0: 0.5274203
+flux - 1/eps by quadrature: -0.736290, closed form -E0: -0.736290
+ok      closed form and quadrature agree
+ok      the slope is 0.5274 to four digits
+ok      the flux is larger than that of the hemisphere, 1/eps - 1
+ok      control: a constant that is wrong by one per cent is noticed
+ok      control: the angle 60 in place of 90 degrees gives another slope
+ok      corner of  20 degrees: lam < 0 and increasing; first -4.26, at the turning point -1.3604, last -3.2e-01
+ok      corner of  45 degrees: lam < 0 and increasing; first -3.71, at the turning point -0.5679, last -3.4e-02
+ok      corner of  70 degrees: lam < 0 and increasing; first -3.00, at the turning point -0.3132, last -8.5e-03
+ok      corner of  90 degrees: lam < 0 and increasing; first -2.26, at the turning point -0.1961, last -3.5e-03
+ok      corner of 110 degrees: lam < 0 and increasing; first -1.50, at the turning point -0.1146, last -1.6e-03
+ok      corner of 135 degrees: lam < 0 and increasing; first -0.67, at the turning point -0.0463, last -5.1e-04
+ok      corner of 160 degrees: lam < 0 and increasing; first -0.14, at the turning point -0.0091, last -8.8e-05
+ok      corner of 170 degrees: lam < 0 and increasing; first -0.03, at the turning point -0.0023, last -2.2e-05
+ok      control: with the wrong sign of the flux lam is not increasing
+RESULT ALL CHECKS PASSED

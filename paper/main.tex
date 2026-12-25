@@ -1,0 +1,314 @@
+\documentclass[10pt]{article}
+\usepackage[a4paper,margin=2.2cm,top=1.9cm,bottom=2.1cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,url,tikz,booktabs}
+\newtheorem{theorem}{Theorem}\newtheorem{lemma}[theorem]{Lemma}\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{remark}\newtheorem*{remark}{Remark}
+\newcommand{\Dd}{\mathcal D}\newcommand{\dd}{\mathrm d}\newcommand{\ar}{\mathrm{area}}\newcommand{\eps}{\epsilon}
+\newcommand{\Lam}{\Lambda}\newcommand{\Sg}{\Sigma}\newcommand{\R}{\mathbb R}\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\HA}{\textup{(A)}}\newcommand{\HB}{\textup{(B)}}\newcommand{\HC}{\textup{(C)}}\newcommand{\HCt}{\textup{(C$'$)}}
+\emergencystretch=1.5em
+\title{\vspace{-14mm}The cyclic entropy inequality for five wedges of a disc\\at different times: a conditional proof}
+\author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
+\date{\small Preprint, version 1.0, 25 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+In static holographic states the entropies of five regions obey the cyclic inequality of Bao, Nezami, Ooguri, Stoica, Sully and Walter. For regions whose edges lie at different times a proof in four or more bulk dimensions is known only in special cases. We consider the vacuum of AdS$_4$ and a disc whose boundary circle lies at one time, cut into five wedges by straight radii that are spacelike to each other and have the same time at the centre. Otherwise their times are arbitrary functions with slope less than one. Suppose that no two neighbouring wedges have more than $180$ degrees together. \emph{Assume} that certain extremal discs exist for a one-parameter family of cone angles, with the usual expansions, that their area is absolutely continuous along the family with the derivative given by the first variation, and that the smaller regions have regular slices on which their surfaces are least. Then the cyclic inequality holds with strict sign. We do not prove these hypotheses; for the spaces with a cone they are open even if all times are zero. The proof does not cut surfaces of different regions with each other. It opens an angle, writes the change of the area as the flux of a rotation field through one surface, and finds the sign of the flux by counting the components of level sets on a disc. The logarithmic terms of six wedges that meet at a point obey the inequality at every slope, if the surfaces exist and obey strong subadditivity. The argument does not extend to the static inequalities that are known to fail for regions near a null plane, and we show where it stops.
+\end{abstract}
+
+\section{The question, what was known, and the result}
+The entropy of a boundary region $X$ of a static holographic state is the area of a least surface (Ryu and Takayanagi \cite{RT}); in a state that depends on time it is the area of an extremal surface (Hubeny, Rangamani and Takayanagi, HRT \cite{HRT}). We put $4G_N=1$. For five regions $A_1,\dots,A_5$, indices modulo $5$, the cyclic inequality is
+\begin{equation}\label{cyc}C_5:=\sum_jS(A_jA_{j+1}A_{j+2})-\sum_jS(A_jA_{j+1})-S(A_1A_2A_3A_4A_5)\ \ge\ 0 .\end{equation}
+
+\emph{What is due to others.} For static states \eqref{cyc} and its analogues for every odd number of regions were proved by Bao, Nezami, Ooguri, Stoica, Sully and Walter \cite{BNOSSW}; strong subadditivity (SSA) was proved by Headrick and Takayanagi \cite{HT}, and monogamy of mutual information (MMI) by Hayden, Headrick and Maloney \cite{HHM}. In the time-dependent case Wall \cite{W} proved SSA and MMI with maximin surfaces, under assumptions to which we return in Section~\ref{hyp}. For three bulk dimensions Czech and Dong \cite{CD} proved all inequalities that have a contraction map, for simply connected bulks; Grado-White, Grimaldi, Headrick and Hubeny \cite{GGHH} extend this to bulks with the fundamental group $\mathbb Z$ and point out an error in the proof of \cite{CD} for bulks that are not simply connected. Equal wedges of a disc, and the use of \eqref{cyc} for them, are due to Grimaldi \cite{G} and to Bao and Ferko \cite{BF}. The limit $x\to0$ of \eqref{bracket} is also theirs: \cite[eq.~(3.7)]{G} at one time and \cite[Theorem 4.4]{BF}, derived from the cyclic inequalities, which both papers assume. Cutting and folding at a mirror, as in Lemma~\ref{start}, was used in static states by Headrick \cite[Section 5.7]{H} and by Casini and Huerta \cite{CH2}. The coefficient of the logarithm that belongs to a corner was studied for minimal surfaces with a cusp by Drukker, Gross and Ooguri \cite{DGO} (its dependence on the angle in \cite{DF}), and for entropies by Casini and Huerta \cite{CH1}, Hirata and Takayanagi \cite{HiT}, who also used SSA for wedges, and Bueno, Myers and Witczak-Krempa \cite{BM,BMW,BW}. That SSA for wedges which are boosted against each other bounds the corner function is noted in \cite{LMW1}, with reference to Casini, Huerta and Leitao \cite{CHL}; \eqref{ssa} is of this kind, and nothing in it is ours. For R\'enyi entropies of integer index $n\ge2$ Lanzetta, Moult and Wang derive further inequalities for the corner function from reflection positivity \cite{LMW1} and from a modular bootstrap \cite{LMW2}. We do not use them. That the area of a surface over a fixed place is concave in the time, and that entropies are therefore minimax values, is in \cite{W,HHu,GGHH2}. The way in which we use nodal domains on a disc goes back to Rad\'o \cite{Ra}. Mishra and Senthilkumar \cite{MS} treat small perturbations of static configurations. Chen \cite{Ch} published a formal proof of \eqref{cyc} for rotating wormholes with three boundaries in three bulk dimensions; we have not checked it.
+
+In four bulk dimensions some static five-party inequalities fail for HRT entropies \cite{C1,C2}. Whether \eqref{cyc} is always true is open.
+
+\emph{What we knew before.} This paper continues our preprint \cite{C3}. Its version 1.2 contains, for wedges of a disc in the vacuum of AdS$_4$ with the circle at one time: equal wedges whose radii are still spacelike to each other at the smaller angle $2\pi/m$, for example with slopes below $\sin36^\circ$ for $m=5$ (Section~10 there); pairs of radii with opposite times, and some families of five wedges built from them (Section~11 there). It asks whether the inequality for one pair of radii, \eqref{bracket} below, holds for all times. Here we show this, with the strict sign, for all times and all angles $0<x<\pi$, but under other hypotheses: \cite{C3} assumes extremal surfaces and slices for the regions themselves; here extremal surfaces are assumed also in auxiliary spaces with a conical singularity. So neither result contains the other. The following is taken from the two preprints. The sum \eqref{sum} over pairs of radii, with the same condition on the angles, is in \cite[Section 13]{C2} and \cite[Section 11]{C3}. If all radii have the \emph{same} time function, the cyclic inequality with the strict sign is in \cite[Section 13]{C2}, for equal and for unequal wedges, under hypotheses on the surfaces of the wedges in AdS$_4$ itself; there the area is compared with a surface of revolution, and it is remarked that its derivative with respect to the angle is a flux of the rotation field. The strip that is inserted into a slice is from \cite[Section 11]{C3}. What is added here are the spaces with a cone, the potential $\Lam$, the count of components, and by these means different times on the two radii. In \cite[Section 14]{C2} the inequality is proved \emph{without} hypotheses on the surfaces for slopes below a bound that is not explicit.
+
+\emph{The result in words.} Theorem~\ref{vertex} treats wedges at one point and assumes only that the surfaces exist and obey SSA. Theorem~\ref{main} treats the disc and is conditional. Section~\ref{turn} has a conditional statement on edges that turn, Section~\ref{numbers} an exact example and the numerical tests, Section~\ref{qseven} explains why inequalities that are known to fail are not proved by the same argument, and Section~\ref{open} lists what is open.
+
+\section{Six rays at one point}\label{sixrays}
+Let six spacelike rays $0,1,\dots,5$ leave one boundary point $v_0$ in this cyclic order, at any slopes in time, pairwise spacelike to each other. $A_k$ is the wedge between the rays $k-1$ and $k$, and $O$ the one between $5$ and $0$. For a ray let $n$ be its direction, a unit spacelike vector of $\R^{1,2}$. Modulo Lorentz transformations there are $2\cdot6-3=9$ parameters. Let $g_{ij}$ be the coefficient of $\ln(L/\eps)$ in the entropy of the region between the rays $i$ and $j$, where $\eps$ is the cutoff and $L$ the size; $-g_{ij}$ is the corner function at the angle $\theta$ with $\cos\theta=n_i\cdot n_j$, if $|n_i\cdot n_j|<1$. If $n_i\cdot n_j<-1$ the two rays span a timelike plane; we assume that the surface exists there too. For a region with four edges HRT takes the smaller one of the two pairings that do not cross. SSA for wedges says, for $i<j<k<l$,
+\begin{equation}\label{ssa}g_{ik}+g_{jl}\ \ge\ g_{ij}+g_{kl},\qquad g_{ik}+g_{jl}\ \ge\ g_{jk}+g_{il}.\end{equation}
+\begin{theorem}\label{vertex} Let an extremal surface exist for each pair of the six rays, also if $n_i\cdot n_j\le-1$, and let the entropies of the wedges at $v_0$ obey SSA, that is \eqref{ssa}. Then the coefficient of $\ln(L/\eps)$ in $C_5$ is not negative, for all slopes of the six rays.\end{theorem}
+\begin{proof} The terms with $1/\eps$ cancel edge by edge. The coefficient is
+\begin{align*}q={}&g_{03}+g_{14}+g_{25}+\min(g_{35}+g_{01},\,g_{05}+g_{13})+\min(g_{45}+g_{02},\,g_{05}+g_{24})\\&-g_{02}-g_{13}-g_{24}-g_{35}-g_{05}-\min(g_{45}+g_{01},\,g_{05}+g_{14}).\end{align*}
+There are four cases for the first two minima; in each of them bound the last minimum by one of its entries.
+
+\emph{First, first}; last $\le g_{45}+g_{01}$: $q\ge g_{03}+g_{14}+g_{25}-g_{13}-g_{24}-g_{05}\ge0$, by $g_{03}+g_{14}\ge g_{13}+g_{04}$ and $g_{04}+g_{25}\ge g_{24}+g_{05}$.
+
+\emph{Second, second}; last $\le g_{05}+g_{14}$: $q\ge g_{03}+g_{25}-g_{02}-g_{35}\ge0$.
+
+\emph{First, second}; last $\le g_{45}+g_{01}$: $q\ge g_{03}+g_{14}+g_{25}-g_{02}-g_{13}-g_{45}\ge0$, by $g_{03}+g_{14}\ge g_{13}+g_{04}$ and $g_{04}+g_{25}\ge g_{02}+g_{45}$.
+
+\emph{Second, first}; last $\le g_{45}+g_{01}$: $q\ge g_{03}+g_{14}+g_{25}-g_{24}-g_{35}-g_{01}\ge0$, by $g_{14}+g_{25}\ge g_{24}+g_{15}$ and $g_{03}+g_{15}\ge g_{01}+g_{35}$.
+\end{proof}
+\emph{Meaning.} Formally the wedges behave like intervals on a line in three bulk dimensions, with a pair function that obeys \eqref{ssa}; this is the situation of Czech and Dong \cite{CD}, and only the short direct proof is written here. A corner can therefore not give a violation that grows with $\ln(1/\eps)$. When two rays become lightlike to each other the coefficients diverge, and the theorem says something about the limit only if $q$ has one. The theorem is \emph{no} evidence that \eqref{cyc} is special: it uses nothing of \eqref{cyc} beyond what one expects for every static inequality. For five wedges that fill a neighbourhood of $v_0$ the regions $A_jA_{j+1}A_{j+2}$ and $A_{j+3}A_{j+4}$ are complements near $v_0$, so $q=0$, and finite parts decide. This is the case of the disc.
+
+\section{The disc: hypotheses and theorem}\label{hyp}
+\emph{Regions.} The bulk metric is $(-\dd t^2+\dd r^2+r^2\dd\varphi^2+\dd z^2)/z^2$. $\Dd$ is the disc $r\le1$ with its circle at $t=0$; $S(\Dd)$ is the area of the hemisphere. A \emph{radius} is a curve $\varphi=$ const, $t=h(r)$, $0\le r\le1$, with $h$ smooth on $[0,1]$, $|h'|<1$, $h(1)=0$. All radii in one arrangement have the same time $h(0)=t_0$ at the centre $v_0$ and are spacelike to each other. The functions $h$ are otherwise arbitrary. (The flow of the Killing field $(1-r^2-z^2-t^2)\partial_t-2t(r\partial_r+z\partial_z)$ fixes the circle and maps each half-plane $\varphi=$ const to itself; so one may put $t_0=0$. We do not need this.)
+
+\emph{One pair of radii.} Let $0<x<\pi$, $2\alpha=\pi-x$, and let $Y$ be the wedge $|\varphi|<\alpha$ with the time $a$ on the radius $\varphi=\alpha$ and $b$ on $\varphi=-\alpha$. The rest $\Dd\setminus Y$ has the angle $\pi+x$. We compare $S(\Dd\setminus Y)$ with $S(Y)$.
+
+\emph{Spaces with a cone.} For $0\le s\le1$ let $K_s$ be the space with the same metric in which $\varphi$ runs through a circle of length $4\alpha+2xs$. It consists of a \emph{front} sector $|\varphi|<\alpha+xs$ and a \emph{back} sector of the angle $2\alpha$. They meet along two half-planes that carry the radius with the time $a$ (at $\varphi=\alpha+xs$) and the one with the time $b$ (at $\varphi=-\alpha-xs$). $K_1$ is AdS$_4$. For $s<1$ the \emph{axis} $r=0$ is a line of cone points with the total angle $2\pi-2x(1-s)<2\pi$. $X_s$ is the part of the disc over the front. The back sector is the mirror image of $Y$, and $X_1$ is the mirror image of $\Dd\setminus Y$. The front sector of $K_0$ is a copy of $Y$ (Figure~\ref{fig}).
+
+\begin{figure}[t]\centering
+\begin{tikzpicture}[scale=0.9]
+\begin{scope}
+\fill[black!12] (0,0)--(72:1.6) arc (72:-72:1.6)--cycle; \draw (0,0) circle (1.6);
+\draw[thick] (0,0)--(72:1.6); \draw[thick] (0,0)--(-72:1.6);
+\node at (0.85,0) {$Y$}; \node[font=\small] at (72:1.9) {$a$}; \node[font=\small] at (-72:1.9) {$b$};
+\node[font=\small] at (0,-2.45) {AdS$_4$: $Y$, angle $\pi-x$};
+\end{scope}
+\begin{scope}[xshift=5.6cm]
+\fill[black!12] (0,0)--(90:1.6) arc (90:-90:1.6)--cycle; \fill[black!32] (0,0)--(18:1.6) arc (18:-18:1.6)--cycle;
+\draw (0,0) circle (1.6); \draw[thick] (0,0)--(90:1.6); \draw[thick] (0,0)--(-90:1.6);
+\node at (1.05,0) {$2xs$}; \node[font=\small] at (0.55,0.95) {front}; \node[font=\small] at (-0.8,0) {back}; 
+\node[font=\small] at (90:1.9) {$a$}; \node[font=\small] at (-90:1.9) {$b$};
+\node[font=\small] at (0,-2.45) {$K_s$: front $\pi-x+2xs$, back $\pi-x$};
+\end{scope}
+\begin{scope}[xshift=11.2cm]
+\draw[->] (-1.9,0)--(2,0) node[right,font=\small] {$x_1$}; \draw[->] (0,0)--(0,2) node[above,font=\small] {axis};
+\draw[thick] (1.6,0) to[out=90,in=0] (0.7,1.15) to[out=180,in=15] (0,1.0) to[out=195,in=130] (-0.45,0.45) to[out=-50,in=140] (0,0);
+\fill (0,1.0) circle (1.3pt) node[above right,font=\small] {$p_1$}; \node[font=\small] at (1.75,-0.25) {arc}; \node[font=\small] at (0,-0.28) {$v_0$};
+\node[font=\small] at (1.45,1.1) {$M_s$}; \node[font=\small] at (0,-2.45) {the middle section of $M_s$};
+\end{scope}
+\end{tikzpicture}
+\caption{Left and middle: the regions, seen from above; the angles in $K_s$ do not add up to $2\pi$ for $s<1$, and the dark part is the inserted strip of Lemma~\ref{start}. Right (schematic): the surface $M_s$ starts at $v_0$ over the back sector, crosses the axis and ends at the front arc.}\label{fig}
+\end{figure}
+
+\emph{Conventions.} Areas are cut at $z=\eps$, and $o(1)$ refers to $\eps\to0$. A \emph{slice} is the graph $t=\sigma$ of a function on the whole space $\{(r,\varphi,z)\}$, spacelike, through the radii and the circle; it is \emph{uniformly spacelike} if the slope of $\sigma$ in the metric $\dd r^2+r^2\dd\varphi^2+\dd z^2$ is below a constant less than $1$. A region of a slice has the trace $X$ if it meets the boundary in $X$. That a surface is least means that the area of any other one, minus its own, has a lower limit $\ge0$ (possibly $+\infty$).
+
+\medskip\noindent\textbf{Hypotheses for the pair $(a,b)$ at the angle $\pi-x$.}
+
+\smallskip\noindent\HA\ \emph{Surfaces.} For every $0<s\le1$ there is a surface $M_s\subset K_s$ with these properties.
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item[(A1)] $M_s$ is a disc, spacelike and extremal, smooth away from the axis and for $s=1$ everywhere. Its closure adds to it the boundary curve of $X_s$, the \emph{edge}, that is the two radii and the front arc. On a spacelike slice of $K_s$ it bounds a region $E_s$ with the trace $X_s$. No causal curve joins two points of $M_s$ or a point of $M_s$ and a point of the edge.
+\item[(A2)] $M_s$ has the usual expansions at the radii and at the arc: with $r=1+r_2z^2+r_3z^3+\dots$ there, and with a free term of order $z^3$. At the three corners it tends after scaling to an extremal cone, with first derivatives and uniformly up to the edges, the terms of order $z^3$ included. At $v_0$ this is the cone of the tangent sector of the back; it lies over this sector. The cones at the three corners agree, up to a mirror, with those of the surface $M_Y$ in \HC.
+\item[(A3)] For $s<1$, $M_s$ crosses the axis transversally. With $\rho^2=r^2+z^2$, near a crossing $\rho$ and $t$ are functions on the hemisphere of directions, with bounded gradient and with the expansion that one expects then: a constant plus the real part of a multiple of $\zeta^\kappa$ plus terms of higher order, also for the first derivatives, where $\zeta=re^{\mathrm i\varphi}$ and $\kappa=2\pi/(4\alpha+2xs)>1$.
+\item[(A4)] $\ar(M_1)=S(\Dd\setminus Y)$.
+\end{itemize}
+\noindent\HB\ \emph{Dependence on $s$.} For every $s_0>0$ the cut area of $M_s$ is absolutely continuous on $[s_0,1]$, for almost every $s$ its derivative is the first variation \eqref{flux} below up to $o(1)$, and here and in the expansions of \HA\ the errors are uniform in $s\in[s_0,1]$.
+
+\smallskip\noindent\HC\ \emph{A slice for the small wedge.} $S(Y)$ is the area of an extremal surface $M_Y$ with the expansions of (A2), and $M_Y$ lies on a uniformly spacelike slice $\Sg_Y=\{t=\sigma\}$ of AdS$_4$, on which no surface that bounds a region with the trace $Y$ has less area. Near the middle of the arc of $Y$ the function $\sigma$ is $C^1$ up to $z=0$, with $|\partial_z\sigma|\le Cz$.
+
+\begin{theorem}\label{main} In the vacuum of AdS$_4$ let $\Dd$ be the disc with its circle at $t=0$. All radii are straight and as above: smooth times with slope less than one, one common time at the centre, spacelike to each other.
+
+\emph{(a)} Let $0<x<\pi$, and let \HA, \HB, \HC\ hold for the times $a,b$ on the radii of a wedge $Y$ of angle $\pi-x$. Then
+\begin{equation}\label{bracket}S(\Dd\setminus Y)-S(Y)\ >\ \frac x\pi\,S(\Dd),\end{equation}
+where the difference of the two sides is its limit for $\eps\to0$.
+
+\emph{(b)} Let five such radii, with times that are otherwise arbitrary, cut $\Dd$ into $A_1,\dots,A_5$, such that no two neighbouring wedges have more than $180^\circ$ together. Let \HA, \HB, \HC\ hold for each pair $A_{j+3}A_{j+4}$ of neighbours with less than $180^\circ$, in the place of $Y$. Then $C_5>0$. In the same way, for $m=2k+1$ wedges of which no $k$ neighbours have more than $180^\circ$ together, $\sum_jS(A_j\cdots A_{j+k})>\sum_jS(A_j\cdots A_{j+k-1})+S(\Dd)$.
+\end{theorem}
+\emph{Reading the hypotheses.} (i) \emph{They are assumed.} We prove them for no choice of the times. For $s<1$ they are open even if all times are zero, and there we have not tested them numerically either. If all times are zero, least surfaces in AdS$_4$ exist by \cite{An} and are regular at a smooth edge by \cite{HL}. For different times we know no theorem on existence beyond small slopes: the normal planes of $M_s$ have signature $(1,1)$, so neither minimization nor the theory of maximal surfaces in spaces of signature $(2,n)$ \cite{LTW} applies. (ii) \emph{Wall's theorem gives none of the three.} That paper assumes a smooth bulk and a generic condition, treats areas as if they were finite, claims no smoothness of slices and surfaces and no expansion at the edge, and does not discuss regions with corners. That a maximin surface is \emph{stable}, from which it follows that it is extremal, is shown there if it is the only least surface on its slice or if the slice is smooth and spacelike; in general it is assumed \cite[Section 3.5]{W}. The vacuum violates the generic condition, and for $s<1$ the space $K_s$ is not smooth. (iii) For $s<1$ it is \emph{not} assumed that $M_s$ is least in any sense. (iv) The strict sign is claimed for slopes less than one only. (v) \HB\ is what one expects of a regular family; it excludes that the family turns back in $s$.
+
+\emph{Why it is true, in words.} If the wedge $\Dd\setminus Y$ is opened by a small angle, its area grows by the flux of the rotation field $\partial_\varphi$ through a section of its surface. For the hemisphere this flux is $S(\Dd)/2\pi$ per unit angle, and \eqref{bracket} says that on the way from $Y$ to $\Dd\setminus Y$ the flux is larger on average. We show that it is larger at each step. The difference of the two fluxes has a potential $\Lam$ on $M_s$ without critical points away from the axis. $M_s$ leaves $v_0$ over the smaller sector and must cross the axis. If the flux were too small, the crossing would be a saddle of $\Lam$ between two paths to $v_0$, and these would enclose a minimum of $\Lam$, which does not exist.
+
+\section{Proof of Theorem \ref{main}}
+\emph{(b) follows from (a).} Let $\pi+x_j$ be the angle of $A_jA_{j+1}A_{j+2}$. Then $\sum_jx_j=3\cdot2\pi-5\pi=\pi$, and the rest of the disc is $A_{j+3}A_{j+4}$, of angle $\pi-x_j$. Hence
+\begin{equation}\label{sum}C_5=\sum_j\Bigl[S(A_jA_{j+1}A_{j+2})-S(A_{j+3}A_{j+4})-\frac{x_j}\pi S(\Dd)\Bigr].\end{equation}
+By assumption all $x_j\ge0$. If $x_j=0$, the bracket vanishes by the mirror at the plane of the two radii. If $x_j>0$ it is positive by (a), and at least one $x_j$ is positive. For $m=2k+1$ one has $\sum_jx_j=(k+1)2\pi-m\pi=\pi$ and the same proof. From now on we prove (a).
+
+\subsection{Two facts on surfaces in a static space}
+Let $P$ be a surface in $\{(r,\varphi,z)\}$ and $\tau$ a function on it. The graph of $\tau$ has the area $A(P,\tau)=\int_P\sqrt{1-|\nabla_P\tau|^2}\,\dd A_P$, where the slope is taken in $\dd r^2+r^2\dd\varphi^2+\dd z^2$ and $\dd A_P$ in this metric divided by $z^2$. It is concave in $\tau$. By (A1) $M_s$ is the graph of a function $\tau_s$ over its projection $P_s$, and it is critical. So for every slice $t=\sigma$ of $K_s$ that near the radii and corners differs from $\tau_s$ on $P_s$ as below,
+\begin{equation}\label{concave}A(P_s,\sigma)\ \le\ \ar(M_s)+o(1).\end{equation}
+The error is the boundary term $\oint z^{-2}\,\partial_\nu\tau_s\,(\sigma-\tau_s)$ at $z=\eps$. It is $O(\eps)$ at the radii, where $\partial_\nu\tau_s=O(z)$, if $\sigma-\tau_s=O(z^2)$ there, and at the arc, where $\partial_\nu\tau_s=O(z^2)$, if $\sigma-\tau_s=O(z)$ there. Near a corner it is $o(1)$ if $\sigma-\tau_s=o(1)\,z^2/l$ at the distance $l$ from the corner.
+
+\begin{lemma}[near the arc]\label{arc} There are $r_0,C>0$ such that for all $0<s\le1$ and $|\varphi|\le\frac\alpha2$ the points of $M_s$ with $|r-1|<r_0$ and $z<r_0$ satisfy $|r-1|+|t|\le Cz^2$. Of the other points with $|r-1|<r_0$, $z<r_0$, those with $r<1-Cz^2$ belong to the projection of $E_s$, and those with $r>1+Cz^2$ do not.\end{lemma}
+\begin{proof} Let $x_1=(1-r_0,\varphi)$ and $x_2=(1+r_0,\varphi)$ be boundary points at $t=0$, and let $d_i$ be the distance from $x_i$ on the cone. \emph{For small $r_0$, independent of $s$ and $\varphi$, a point of the edge with the time $h$ has $d_i\ge r_0+|h|$.} On the arc $h=0$ and this is clear. For the point $r'$ of a radius $|h|\le\kappa_0(1-r')$ with $\kappa_0<1$. Its distance from $x_2$ is at least $1+r_0-r'$. Its distance from $(1,\varphi)$ is larger than $1-r'$ for $r'>0$ and equal to $1$ for $r'=0$, and the angle between them is at least $\frac\alpha2$. So this distance is at least $\kappa_0(1-r')+2r_0$ if $r_0$ is small, and $d_1$ is smaller by at most $r_0$.
+
+\emph{No point of $M_s$ is timelike to a boundary point $q=(x_i,t_q)$ with $|t_q|<r_0$.} Put $W=(d_i^2+z^2-(t-t_q)^2)/z$ on $M_s$. The numerator is continuous up to the edge and there at least $(r_0+|h|)^2-(|h|+|t_q|)^2>0$. So $W\to+\infty$ at the edge, and if $W<0$ somewhere, then $W$ has a negative minimum at a point $p$ of $M_s$. In AdS$_4$ the function $W$ is linear in the embedding space. Hence $\Delta W=2W+\dd W(H)$ on a spacelike surface, and the mean curvature vector $H$ of $M_s$ is zero in both normal directions. (This is the maximum principle for one function on one surface with a Riemannian metric; two surfaces are not compared.) If $s=1$, or if $p$ is neither on the axis nor on the half-plane opposite to $x_i$, this gives $\Delta W=2W<0$ at $p$, which is impossible at a minimum. Let $s<1$. On the opposite half-plane, at the angle $\pi-x(1-s)$ from $x_i$, $W$ is the smaller one of two such functions, one for each way around the axis. Both have the value $W(p)$ at $p$ and are not smaller than $W$ near $p$, so they have the same minimum there, which is impossible as before. If $p$ is on the axis, go from $p$ in the direction of $x_i$. There $zW=\rho^2+r_i^2-2rr_i-(t-t_q)^2$, where $r_i>0$ is the radius of $x_i$, and $\rho$, $t$ and $z$ change by $o(r)$ only, by (A3). So $W$ falls linearly in $r$, and $p$ is no minimum. Hence $W\ge0$ on $M_s$. (It would not be enough that $M_s$ lies on a slice with the trace $X_s$ and is spacelike to its edge. Here it is used that $M_s$ is extremal.)
+
+Let $|t_q|\to r_0$. This gives $d_i^2+z^2\ge(r_0+|t|)^2$ on $M_s$. At the angle $\varphi$ one has $d_1=r_0+(r-1)$ and $d_2=r_0-(r-1)$ for $|r-1|<r_0$. So for $z<r_0$
+\[r_0\pm(r-1)\ \ge\ \sqrt{(r_0+|t|)^2-z^2}\ \ge\ r_0+|t|-\frac{z^2}{r_0},\qquad\text{that is}\quad|r-1|+|t|\le\frac{z^2}{r_0}.\]
+Put $C=1/r_0$. In the range $|\varphi|\le\frac\alpha2$, $|r-1|<r_0$, $z<r_0$ the sets $\{r<1-Cz^2\}$ and $\{r>1+Cz^2\}$ are connected and do not meet $P_s$, the boundary of the projection of $E_s$. The first one reaches $z=0$ inside $X_s$, the second one outside. This is the last claim.
+\end{proof}
+There are no points of $M_s$ with $r\ge1$, by the remark after Lemma~\ref{cones}, which does not depend on this section.
+
+\subsection{The start of the family}
+\begin{lemma}\label{start} There is a function $\omega(s)\to0$ for $s\to0$ with $\ar(M_s)\ge S(Y)+\frac{2xs}\eps-\omega(s)-o(1)$.\end{lemma}
+\begin{proof} Put $w=2xs$, and let $\sigma(r,\varphi,z)$ be the function of \HC. We use this slice of $K_s$: in the front $t=\sigma(r,\varphi-xs,z)$ for $xs\le\varphi\le\alpha+xs$, $t=\sigma(r,\varphi+xs,z)$ for $-\alpha-xs\le\varphi\le-xs$, and $t=\sigma(r,0,z)$ on the \emph{strip} $|\varphi|<xs$; in the back the mirror image of $\sigma$ over $|\varphi|\le\alpha$. It is continuous, uniformly spacelike, and passes through the radii and the arc. Near the radii and corners \eqref{concave} applies: $\Sg_Y$ contains $M_Y$ and is Lipschitz, $M_Y$ and $M_s$ are both perpendicular to the boundary up to $O(z^2)$ and have the same corner cones up to a mirror.
+
+Let $E$ be the projection of $E_s$, and let $E_+$, $E_-$, $E_b$ be the parts of $E$ over the right part, the left part and the back, moved to $0<\varphi<\alpha$, to $-\alpha<\varphi<0$ and, by the mirror, to $|\varphi|<\alpha$. Put $G=(E_+\cup E_-)\setminus E_b$ in $\Sg_Y$. Over the half-planes $\varphi=\pm\alpha$ front and back have the same points, so $G$ has no face there. At $z=0$ it is $Y$. So $\ar(\partial G)\ge S(Y)-o(1)$ by \HC. Except for a face in the half-plane $\varphi=0$, contained in the symmetric difference $F$ of the traces of $E_+$ and $E_-$, the boundary of $G$ is covered by the boundaries of $E_+,E_-,E_b$. In the strip the slice has the metric of the half-plane $\varphi=0$ of $\Sg_Y$ plus $r^2\dd\varphi^2/z^2$. The projection along $\varphi$ does not increase areas, and it maps the part of $\partial E$ in the strip onto a set that contains $F$. This gives $\ar(M_s)\ge S(Y)-o(1)$.
+
+The term $w/\eps$ comes from the part of the strip with $r>1-r_0$ and $z<\eta$, $\eta$ fixed; elsewhere we keep the last estimate. (For small $s$ the set $F$ may be large near $v_0$; this does no harm.) At the height $z$ let $l(z)$ be the length of the part of $F$ with $r>1-r_0$, in the metric of the slice without the factor $1/z^2$. For small $s$ Lemma~\ref{arc} gives $l\le Cz^2$, and $\partial E$ crosses the whole width, so its length at this height is at least $\sqrt{l^2+w^2}\,(1-Cz^2)\ge(l+w-\min(l,w))(1-Cz^2)$. On the slice $|\nabla z|^2=1+\sigma_z^2/(1-|\nabla\sigma|^2)\le1+Cz^2$ in this scale, by \HC, and an area is at least $\int z^{-2}\int|\nabla z|^{-1}\dd l\,\dd z$, with equality for $F$. So this part of the strip has, in addition to the area of $F$, at least
+\[\int_\eps^\eta\bigl(w-\min(Cz^2,w)-Cwz^2\bigr)\frac{\dd z}{z^2}\ \ge\ \frac w\eps-\frac w\eta-2\sqrt{Cw}-C\eta w .\qedhere\]
+\end{proof}
+Without $|\partial_z\sigma|\le Cz$ the factor $|\nabla z|^{-1}$ could stay below $1$ at all heights, and the loss would be of order $w/\eps$. This is why \HC\ asks for it.
+
+\subsection{The flux and its potential}
+Let $\xi=\partial_\varphi$. If the front is widened by $\dd f=2x\,\dd s$ at an angle $\varphi_0$, the first variation of the area is
+\begin{equation}\label{flux}\frac{\dd}{\dd s}\ar(M_s)=2x\,e(s),\qquad e(s)=\int_{M_s\cap\{\varphi=\varphi_0\}}\ip\xi\nu\,\dd l,\qquad\nu=\frac{\nabla\varphi}{|\nabla\varphi|}\ \text{ in }M_s,\end{equation}
+because the change of the metric is a multiple of $|\xi|^2\dd\varphi^2$, whose trace on $M_s$ is $|\xi|^2|\nabla\varphi|^2$, and because $M_s$ is critical. The radii do not move, and the corner at $v_0$ lies over the back, which does not change. Let $J$ be the turn by $90^\circ$ in $TM_s$. Since $\xi$ is a Killing field and $M_s$ is extremal, the $1$-form $j(v)=\ip\xi{Jv}$ on $M_s$ is closed. This is the classical flux of a Killing field through a minimal surface; for surfaces of constant mean curvature see \cite{KKS}, in hyperbolic space \cite{KKMS}. So $e(s)$ is the integral of $j$ from the axis to the arc and does not depend on $\varphi_0$ in the front.
+
+Let $\rho^2=r^2+z^2$, $z=\rho\cos\chi$ and $U=\rho/z=1/\cos\chi$. The metric is the sum of
+\[h_1=\frac{\dd\rho^2-\dd t^2}{z^2}\qquad\text{and}\qquad g_H=\frac{\dd\chi^2+\sin^2\!\chi\,\dd\varphi^2}{\cos^2\!\chi},\]
+and $g_H$ is the metric of the hyperbolic plane, with $U$ the hyperbolic cosine of the distance from the axis. With $J_H$ the turn in the hyperbolic plane, $\ip\xi{J_H\,\cdot}=\dd U$; for a hemisphere this is $j$. Put $\dd\Lam=j-\dd U$; $\Lam$ is a function on the disc $M_s$.
+
+At a point of $M_s$ off the axis let $e_1,e_2=Je_1$ be an orthonormal basis that diagonalizes $h_1$ on the tangent plane, $h_1(e_1,e_1)=p$, $h_1(e_2,e_2)=-q$. The determinant of $\dd\rho^2-\dd t^2$ on a plane is $-(\dd\rho\wedge\dd t)^2\le0$, so we can take $p,q\ge0$. The projections $V_i$ of $e_i$ to the hyperbolic plane are orthogonal, $|V_1|^2=1-p$, $|V_2|^2=1+q$, and $V_2=\varepsilon kJ_HV_1$ with $k=|V_2|/|V_1|$, $\varepsilon=\pm1$ (if $V_1\ne0$). With $\xi=J_H\nabla U$ one finds $\dd\Lam(e_1)=(\varepsilon k-1)\ip{\nabla U}{V_1}$ and $\dd\Lam(e_2)=(1-\varepsilon k)\ip{\nabla U}{J_HV_1}$, hence
+\begin{equation}\label{gradient}|\dd\Lam|=|\nabla U|\,\bigl(|V_2|-\varepsilon|V_1|\bigr),\end{equation}
+also for $V_1=0$. So off the axis $\Lam$ is critical only where $p=q=0$, that is where $h_1$ vanishes on the tangent plane.
+
+\begin{lemma}[light cones]\label{cones} At no point of $M_s$ off the axis does $h_1$ vanish on the tangent plane.\end{lemma}
+\begin{proof} If it does at $p_*$, then $\dd\rho=\varsigma\,\dd t$ on the tangent plane, $\varsigma=1$ or $-1$. Put $c=t(p_*)-\varsigma\rho(p_*)$ and
+\[F=\frac{\rho^2-(t-c)^2}z .\]
+In the embedding space $F$ is a linear function, invariant under the rotations. So it is defined on $K_s$, and $\Delta F=2F$ on the extremal surface $M_s$, also across the axis, where $F$ is bounded. $F$ and $\dd F=2\rho(\dd\rho-\varsigma\,\dd t)/z$ vanish at $p_*$, so at least four sectors with alternating signs of $F$ meet there.
+
+On a radius with the time $h$ the sign of $F$ near the boundary is that of $r-|h(r)-c|$, which increases strictly with $r$, because $|h'|<1$. At the arc $\rho^2-(t-c)^2\to1-c^2$.
+
+\emph{Case $|c|<1$, $c\ne t_0$.} On each radius the sign changes once, from $-$ to $+$. So $F\to+\infty$ on one connected piece of the edge, which contains the arc, and $F\to-\infty$ on the complementary piece, which contains $v_0$. By the maximum principle for $\Delta F=2F$ every component of $\{F>0\}$ and of $\{F<0\}$ reaches its piece of the edge, and near the two points where the sign changes the zero set is one curve. Hence $\{F>0\}$ and $\{F<0\}$ are connected. In a disc this contradicts four alternating sectors at $p_*$, by Jordan's theorem.
+
+\emph{Case $c=t_0$.} No point of $M_s$ is causally related to $v_0$, so $F>0$ on $M_s$. \emph{Case $|c|\ge1$.} Then $F<0$ at the radii, and at the arc $F\to-\infty$ or, for $|c|=1$, $F\to0$. So $F<0$ on $M_s$. In both cases $F(p_*)=0$ is impossible.
+\end{proof}
+For $c=\pm1$ the last case shows $\rho+|t|<1$ on $M_s$. With $\rho=1+\rho_3z^3+\dots$, $t=\tau_3z^3+\dots$ near the arc it gives $\rho_3<-|\tau_3|$, since a negative solution of $\Delta F=2F$ that tends to zero at the arc behaves exactly like $z^2$.
+
+\subsection{The potential at the edge and at the axis}
+\emph{Radii.} The surface leaves a straight radius vertically up to $O(z^3)$ in $\varphi$, so the potential $\Lam+U$ of $j$ has a finite limit, while $U\to\infty$: $\Lam\to-\infty$.
+
+\emph{Arc.} There $p\sim9(\rho_3^2-\tau_3^2)z^4$ with $e_1$ in the direction of $z\partial_z$. So $\Lam$ tends to a constant $\Lam_{\rm arc}$, the same along the arc, and $\Lam<\Lam_{\rm arc}$ near it.
+
+\emph{Centre.} On the cone at $v_0$ the form $j$ is invariant under dilations, so $\Lam=-e_0\ln\rho+O(1)$ inside. The section of $M_s$ over a ray of the back runs from $v_0$ to the axis. The flux through it is positive for $\nu$ in the direction of growing $\varphi$. Going on over the axis into the front, the direction of growing $\varphi$ changes its side; so $j<0$ outwards from $v_0$, that is $e_0>0$ and $\Lam\to+\infty$ at $v_0$.
+
+\emph{Ends of the radii on the circle.} Here an explicit formula decides.
+\begin{lemma}[corners]\label{corner} Let the tangents of the arc and of the edge at a corner of $M_s$ on the circle include the angle $\Omega\in(0,\pi)$ in the metric of $\R^{1,2}$. At the distance $\delta\to0$ from the corner $\Lam=\lambda/\delta$ to leading order, where $\lambda$, along the section of the cone, increases strictly from $-\infty$ at the radius to $0$ at the arc.\end{lemma}
+\begin{proof} Near the corner $\xi$, $U$ and $h_1$ become $\partial_y$, $1/z$ and $(\dd x^2-\dd t^2)/z^2$, where $y$ is the direction of the arc and $x$ the radial one. The two tangents span a spacelike plane that contains the $y$-axis. A boost in $(x,t)$ moves this plane to $t=0$ and changes none of the three. After it $t/z$ is a solution of $\Delta F=2F$ on the extremal cone of (A2) that is invariant under dilations and tends to zero at the edges. So $t=0$ on this cone, and it is a cone over a sector of angle $\Omega$ at $t=0$. There is only one, the least cone, because by the formula for $\dd\beta/\dd\gamma$ below $\Omega$ decreases strictly from $\pi$ to $0$ when the least value $u_0$ of $u$ grows. Let $(u,\theta)$ be polar coordinates in the hyperbolic plane of directions, $\cosh u=\delta/z$, with the arc at $\theta=\frac\pi2$ and the radius at $\theta=\frac\pi2-\Omega$. The cone is a curve in this plane, critical for the length with the weight $\cosh u$. In terms of its arc length, a dot for the derivative,
+\begin{equation}\label{first}\cosh u\,\sinh^2\!u\;\dot\theta=E_0,\qquad E_0=\cosh u_0\sinh u_0,\end{equation}
+where $u_0$ is the least value of $u$. One checks with \eqref{first} that the potential of $j$ is
+\begin{equation}\label{f}\frac f\delta,\qquad f=\cosh u\;\dot u\,\sin\theta+E_0\coth u\,\cos\theta,\qquad\dot f=\sinh u\,\sin\theta .\end{equation}
+At the arc $f-\cosh u\to0$, so $\lambda=f-\cosh u$ and $\dot\lambda=\sinh u\,(\sin\theta-\dot u)$. At the radius $f$ is bounded for $\Omega=\frac\pi2$, and in general $\lambda\sim-(1+\cos\Omega)\cosh u\to-\infty$.
+
+Let $\beta\in(0,\frac\pi2]$ with $\sin\beta=E_0/(\cosh u\sinh u)$, so $|\dot u|=\cos\beta$. On either half of the curve let $\gamma\in(0,\frac\Omega2)$ be the angle between the point and the nearer edge. Along each half, away from the edge,
+\[\frac{\dd\beta}{\dd\gamma}=\frac{\cosh^2\!u+\sinh^2\!u}{\cosh u}>1,\qquad\beta=\gamma=0\ \text{at the edge}.\]
+So $0<\beta-\gamma\le\frac\pi2-\frac\Omega2$, with the largest value at $u_0$. On the half next to the arc $\theta=\frac\pi2-\gamma$ and $\sin\theta=\cos\gamma>\cos\beta=\dot u$. On the other half $\sin\theta=\cos(\Omega-\gamma)$ and $\dot u=-\cos\beta=\cos(\pi-\beta)$, and $\Omega-\gamma<\pi-\beta$ because $\beta-\gamma\le\frac{\pi-\Omega}2<\pi-\Omega$. So $\dot\lambda>0$ everywhere.
+\end{proof}
+For straight radii $\Omega=90^\circ$, and $\lambda$ does not depend on the slope of the radius at the circle. Next to the arc $\dot\lambda$ is of the order $(z/\delta)^3$, like the free term in (A2). So by (A2), near such a corner, $\Lam<\Lam_{\rm arc}$ and $\Lam$ increases along the sections towards the arc. Hence no component of a set $\{\Lam>l\}$ begins at the corner, and no two join there.
+
+\emph{Axis, $s<1$.} Near $v_0$ the axis lies in $E_s$, because the cone lies over the back, and for $\rho>1$ outside. So $M_s$ crosses it at points $p_1,\dots,p_N$ with signs, $+$ for leaving $E_s$, and there is one $+$ more than there are $-$. Let $\kappa=2\pi/(\text{total angle})>1$ and $\zeta=re^{\mathrm i\varphi}$. Near a crossing, by (A3), $\rho=\rho_0(1+\mathrm{Re}\,\mathcal A\zeta^\kappa+\dots)$ and $t=t_*+\rho_0\,\mathrm{Re}\,\mathcal B\zeta^\kappa+\dots$. If $\mathcal A=\pm\mathcal B$, then $F$ with $c=t_*\mp\rho_0$ vanishes at the crossing at least like $r^{2\kappa}$, and four sectors meet there, which is excluded as in Lemma~\ref{cones}. So $\mathcal A^2\ne\mathcal B^2$. At a crossing with the sign $+$ one has $\varepsilon=1$, and \eqref{gradient} with the part of $h_1$ without trace gives
+\begin{equation}\label{saddle}\Lam=\Lam(p_i)+\tfrac\kappa4\,\mathrm{Re}\bigl[(\mathcal A^2-\mathcal B^2)\zeta^{2\kappa}\bigr]+\dots\end{equation}
+Around the axis these are exactly two periods: a \emph{saddle} with two rising and two falling sectors. At a crossing with the sign $-$ the orientation is reversed, $\Lam=$ const $-2U+\dots$: a strict local \emph{maximum}.
+
+\subsection{Counting components}
+\begin{proposition}[flux]\label{fluxprop} Under \HA, for $0<s<1$,
+\begin{equation}\label{excess}e(s)-\Bigl(\frac1\eps-1\Bigr)=\Lam_{\rm arc}-\sum_i\mathrm{sign}(p_i)\,\Lam(p_i)+o(1),\end{equation}
+and the limit for $\eps\to0$ is positive.\end{proposition}
+\begin{proof} The curves $M_s\cap\{\varphi=\varphi_0\}$ in the front end once at every $p_i$ and once at the arc, and nowhere else. The potential of $j$ is $\Lam+U$, with $U=1$ on the axis and $U=\frac1\eps+o(1)$ at the arc, and $\sum_i\mathrm{sign}(p_i)=1$. This is \eqref{excess}.
+
+\emph{One crossing.} Suppose $\Lam_{\rm arc}\le\Lam(p_1)$. Follow $\Lam$ upwards from $p_1$ in its two rising sectors. There is no other critical point, $\Lam\to-\infty$ at the radii, and the arc is too low. So both paths end at $v_0$. Together they enclose a falling sector of $p_1$ and no point of the edge except $v_0$. Then $\Lam$ has a minimum inside, which is impossible.
+
+\emph{The general case.} Let $N_\pm$ be the numbers of crossings with the signs $\pm$, $N_+=N_-+1$. For decreasing $l$ count the components of $\{\Lam>l\}$. New ones are born only at $v_0$ (at $l=+\infty$), at the arc (at $l=\Lam_{\rm arc}$) and at the $N_-$ maxima: elsewhere there is no critical point, at the radii $\Lam\to-\infty$, and nothing begins or joins at the corners on the circle, by Lemma~\ref{corner}. All of them are births, because $\Lam<\Lam_{\rm arc}$ near the arc and the maxima are strict; so there are exactly $N_++1$. Two components can join only at one of the $N_+$ saddles, at most two at each. For $l\to-\infty$ one component is left. So every saddle joins two components. Let $b(l)$ be the number of births above $l$ without the one at $v_0$, and $m(l)$ the number of saddles above $l$. The number of components is $1+b(l)-m(l)\ge1$, so $b\ge m$. Just above the highest saddle $b\ge1$ and $m=0$, since this saddle joins two components. Hence
+\[\Lam_{\rm arc}+\sum_{\text{maxima}}\Lam(p_i)-\sum_{\text{saddles}}\Lam(p_i)=\int(b-m)\,\dd l>0 .\qedhere\]
+\end{proof}
+\emph{A check without counting.} Let all times be zero, and let $M_s$ be symmetric under $\varphi\to-\varphi$. Then $M_s$ is orthogonal to the half-plane $\varphi=0$, so $\ip\xi\nu=|\xi|=\sinh\eta$ on this section, where $\eta$ is the distance from the axis in $g_H$. The line element of the section is $\dd l=(\dd\eta^2+\dd\rho^2/z^2)^{1/2}\ge|\dd\eta|$. Hence $e(s)\ge\int\sinh\eta\,\dd\eta=\frac1\eps-1+o(1)$ directly, for every $s$. Times enter $\dd l^2$ with the other sign, and then this estimate is not available. So arrangements at one time are no serious test of Proposition~\ref{fluxprop}.
+
+\subsection{End of the proof}
+$S(\Dd)=2\pi(\frac1\eps-1)$. By (A4), \HB, \eqref{flux} and Proposition~\ref{fluxprop}, for $0<s_0<1$,
+\[S(\Dd\setminus Y)-\ar(M_{s_0})=\int_{s_0}^12x\,e(s)\,\dd s=2x(1-s_0)\Bigl(\frac1\eps-1\Bigr)+\mu(s_0)+o(1),\]
+where $\mu(s_0)>0$ increases when $s_0$ decreases. By Lemma~\ref{start} $\ar(M_{s_0})\ge S(Y)+\frac{2xs_0}\eps-\omega(s_0)-o(1)$. Together
+\[S(\Dd\setminus Y)-S(Y)-\frac x\pi S(\Dd)\ \ge\ 2xs_0+\mu(s_0)-\omega(s_0)-o(1).\]
+Let $\eps\to0$ and then $s_0\to0$. The limit exists: at the radii, at the centre and at the ends of the radii the divergent terms of the first two entropies cancel by (A2), and the lengths of the two arcs differ by $2x$. This proves \eqref{bracket}.\hfill$\square$
+
+\section{Edges that turn: a conditional statement}\label{turn}
+For equal wedges the radii may be replaced by congruent curves. This statement is weaker than Theorem~\ref{main}, because one more hypothesis concerns a space with a cone.
+
+Let $m=2k+1\ge3$ and $x=\pi/m$. Let the edges be $e_j$: $\varphi=2\pi j/m+\psi(r)$, $t=h(r)$, $0\le r\le1$, with the same smooth functions $\psi,h$ for all $j$, $|h'|<1$ and $h(1)=0$. They are spacelike to each other, because points of turned copies at the radii $r,r'$ have at least the distance $|r-r'|$. The arrangement has the rotations of the $m$-gon as symmetries but no mirror. Let $Y$ consist of $k$ neighbours; its angle is $2\alpha=\pi-x$. Define $K_s$ with the front angle $2\alpha+2xs$ and the back angle $2\alpha$ as before, but with two congruent copies of $e_0$ as edges between front and back. Then $X_1$ consists of $k+1$ neighbours. Let
+\begin{itemize}
+\item[\HCt] $K_0$ have a uniformly spacelike slice through the edges and the circle on which no surface that bounds a region with the trace $X_0$ has less area than $S(Y)$; near one point of the front arc let it be as regular as in \HC, and near the edges let it differ from $M_s$ as \eqref{concave} requires.
+\end{itemize}
+\begin{proposition}\label{turning} If \HA, \HB\ (with $S(X_1)$ in (A4), and without the last sentence of (A2)) and \HCt\ hold for these edges, then $\sum_jS(A_j\cdots A_{j+k})>\sum_jS(A_j\cdots A_{j+k-1})+S(\Dd)$.\end{proposition}
+\begin{proof} By symmetry all brackets in \eqref{sum} are equal, so \eqref{bracket} is enough. \emph{Flux.} Lemma~\ref{cones} uses the edges only through $r$, $t$ and $|\dd t/\dd r|<1$. Lemma~\ref{corner} holds for every $\Omega$. In \eqref{flux} take a section that lies between the edges; $j$ is closed. Near an edge the potential of $j$ is $\pm r^2\psi'/(\varpi z)+O(1)$ with $\varpi^2=1+r^2\psi'^2-h'^2$, and $r|\psi'|<\varpi$ because $|h'|<1$. So $\Lam=[\pm r^2\psi'/\varpi-r]/z+O(1)\to-\infty$ as before, and Proposition~\ref{fluxprop} holds.
+
+\emph{Start.} A strip that is inserted along a cut which is not orthogonal to $\partial_\varphi$ can have less area than its face. So we use a map $\Gamma:K_s\to K_0$, $\Gamma(t,r,\varphi,z)=(t,r,g(r,\varphi),z)$. Put $w=2xs$, and choose a smooth curve $\varphi=\Phi(r)$ between the edges of the front, at a fixed distance from them, that is constant for $r\le r_1$ and for $r\ge1-r_1$, in the second case with the value named in \HCt; this is possible for small $r_1$. For $r\le r_1/2$ and $r\ge1-r_1/2$ let $g$ collapse the strip of width $w$ at $\Phi$. For $r_1\le r\le1-r_1$ let it compress a zone of fixed width around $\Phi$ linearly by $w$. In between interpolate. Then $g$ does not increase differences of $\varphi$, and $|\partial_rg|\le Cw$. So $\Gamma$ does not increase lengths for $r\le r_1/2$ and $r\ge1-r_1/2$, increases them by a factor $1+Cw$ at most elsewhere, and is an isometry near the edges. Pull the slice of \HCt\ back with $\Gamma$. As in Lemma~\ref{start} the image of $\partial E$ covers the boundary of a region with the trace $X_0$, and near the arc one gains $\frac w\eps-2\sqrt{Cw}-O(w)$. Let $M_s'$ be the copy of $M_s$ on this slice, that is the graph over the same projection $P_s$. By \eqref{concave} its area is at most $\ar(M_s)+o(1)$. The loss is at most $Cw$ times the area of $M_s'$ in the zone $r_1/2\le r\le1-r_1/2$ around $\Phi$. There $P_s$ stays above a fixed height, by the argument of Lemma~\ref{arc} with discs inside $X_s$, at the times $h(r)$ of their centres. The area of $M_s'$ in this compact zone is bounded for $s\to0$: by \HB\ and Proposition~\ref{fluxprop} the area of $M_s$ minus $w/\eps$ is at most $\ar(M_1)-2x/\eps$ up to a constant, and the rest of $M_s'$, closed by a piece of the boundary of the zone, has at least the area $S(Y)+\frac w\eps-C$. So $\ar(M_s)\ge S(Y)+\frac w\eps-O(\sqrt w)-o(1)$, and the proof ends as before.
+\end{proof}
+For straight radii \HCt\ follows from \HC\ by folding; this is the first part of the proof of Lemma~\ref{start}. For edges that turn we have no argument for it.
+
+\section{An exact example, and numerical tests}\label{numbers}
+\emph{Exact.} Let all times be zero and $x\to0$. A half-disc is the image of a sector of $90^\circ$ under an isometry, and the middle section of its surface is the curve \eqref{first} with the angle $\frac\pi2$. The flux of the rotation field through it is the integral of $\sinh u\sin\theta$, that is $\dot f$ in \eqref{f}. So $e=\frac1\eps-E_0$; this value is in \cite[Section 13]{C2}, and the isometry was used for the same purpose in \cite[Section 3]{G}. The bracket $B(x)=S(\Dd\setminus Y)-S(Y)-\frac x\pi S(\Dd)$ satisfies
+\begin{equation}\label{limit}B'(0)=2(1-E_0)=0.5274,\qquad E_0=0.73629,\quad\cosh^2\!u_0=1.39001 .\end{equation}
+
+\emph{Numerical, without error bounds.} Two solvers that share no code compute extremal surfaces for given edges, \emph{in} AdS$_4$ \emph{only}, that is for $s=1$. The first one gave, for straight radii, $46$ cases on a coarse and $10$ on a finer mesh: $B>0$, one crossing of the axis, and $\Lam_{\rm arc}>\Lam(p_1)$ in each case. Some values, with $T_1=r^2(1-r)$, $T_2=r(1-r)^2$, $T_3=r(1-r)$, scaled to the largest slope named:
+
+\begin{center}\small
+\begin{tabular}{@{}lllll@{}}\toprule
+angle of $Y$&times on the two radii&largest slope&$B$&$\Lam_{\rm arc}-\Lam(p_1)$\\\midrule
+$144^\circ$&equal to zero&$0$&$0.3333$&$0.093$\\
+$144^\circ$&$T_1$, $T_1$&$0.93$&$0.3371$&$0.094$\\
+$144^\circ$&$T_3$, $-T_3$ (finer mesh)&$0.93$&$0.4021$&$0.095$\\
+$144^\circ$&$T_3$, $-T_2$&$0.93$&$0.3785$&$0.093$\\
+$170^\circ$&$T_1$, $-T_2$&$0.93$&$0.0965$&$0.188$\\
+$60^\circ$&$T_1$, $-T_2$&$0.93$&$1.3370$&$0.006$\\\bottomrule
+\end{tabular}\end{center}
+Its values for the time zero at $144^\circ$, $100^\circ$ and $60^\circ$ extrapolate to the exact slope \eqref{limit}. For an oscillating time function the coarse mesh gave wrong values ($0.26$ and $0.30$ in place of $0.34$), which the finer mesh corrected. The second solver gives $0.330$ to $0.332$ in the first line ($0.331$ to $0.339$ with polynomials of lower degree) and $0.411$ to $0.415$ in the third (lower degree only). So it confirms the sign and the size of the effect of the times, but it is two to three per cent off in the third line; its mesh is too coarse near the corners, and we did not isolate the cause further. For five wedges with the angles $100,95,50,60,55$ degrees, two neighbours above $180^\circ$, it gave $C_5\approx1.7$, near the value for the time zero. This is one case, and far from light-like edges.
+
+\emph{Edges that turn.} The first solver was also run for the angles $144^\circ$ and $100^\circ$ of $Y$ with $\psi=cr$, $cr^2$, $c\sin(\cdot)$ and largest slopes $0$, $0.8$ and $0.9$ in time. It solved $27$ of $30$ cases, $21$ of $24$ with $\psi\ne0$, with $B>0$ in all of them, between $0.333$ and $0.340$ at $144^\circ$; only this angle belongs to Proposition~\ref{turning}, with $m=5$. The other three cases failed because the solver describes a surface over a half-sphere around a point and found no such point; they say nothing. All this was done on one mesh, and by this solver only.
+
+\emph{What was not tested.} No program has treated a space $K_s$ with $s<1$. So Proposition~\ref{fluxprop} is tested at the end point $s=1$ only, and the hypotheses are not tested, except that extremal discs for $s=1$ were found in floating point.
+
+\section{Why the argument does not prove too much}\label{qseven}
+For regions near a null plane the inequality number $7$ of \cite[eq.~(3.18)]{GHH} is violated in the vacuum of AdS$_4$ \cite{C1}, if subadditivity holds for four thin regions, and so is, without this condition, its part
+\[S(ABE)+S(ACE)+S(ADE)+S(BDE)+S(CDE)\ \ge\ S(ABDE)+S(ACDE)+S(BCE)+S(AE)+S(DE).\]
+A proof of \eqref{cyc} that would also prove these is wrong. The steps compare as follows.
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item \emph{Pairs.} \eqref{cyc} is a sum over five pairs of a region and its complement in the disc, each of which needs \emph{one} least surface on \emph{one} slice. Here the complements in $ABCDE$ of the five regions on the left are $CD$, $BD$, $BC$, $AC$, $AB$, and none of them stands on the right. One would need slices that serve several regions at once, and this is where the violation arises.
+\item \emph{Counting.} Suppose the five regions are wedges of a disc in any cyclic order. Do SSA, MMI and the brackets \eqref{bracket}, with their coefficients $x/\pi$, for all pairs of radii imply the inequality? For \eqref{cyc} they do, if no two neighbours have more than $180^\circ$ together. For both inequalities above they do not, for $12$ choices of the angles in all $12$ cyclic orders: a program finds lists of $31$ rational numbers that obey all these laws and violate the inequality, and checks them in exact arithmetic. It finds such lists also for \eqref{cyc} in six examples with two neighbours above $180^\circ$. So there the brackets alone are not enough. (The lists are numbers, not entropies of regions.)
+\item \emph{Light cones.} Lemma~\ref{cones} needs that $r-|t-c|$ is monotone along the radii and that the circle is at one time. For thin regions that are displaced along light rays the sign of $F$ can change more often along the edge.
+\end{itemize}
+
+\section{What is not shown, and what is open}\label{open}
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item \emph{The hypotheses.} Existence and regularity of the discs $M_s$, for $s<1$ even if all times are zero. For \eqref{cyc} itself nothing has to be assumed if the slopes are small: \cite[Theorem 21 and Corollary 22]{C2} give \eqref{cyc} for wedges with any angles, also above $180^\circ$, if the slope between any two points of the edges is below a bound $s_0>0$ that depends on the angles and is not explicit. The flow of Section~\ref{hyp} maps this set of times to others: for each $\lambda$ to times near the common profile $t=\coth\lambda-\sqrt{\coth^2\!\lambda-1+r^2}$, with slope up to $\tanh\lambda$. So there are open sets of five times without a mirror symmetry, with slopes arbitrarily near to one, for which \eqref{cyc} is proved; but then all five times are close to one such profile. We know no proof without hypotheses beyond these sets.
+\item \emph{Fewer hypotheses.} Is it enough to know the surface for $s=1$? This would follow if $\ar(M_s)-2xs/\eps$ were a concave function of $s$. We have no proof. Another way would stay in AdS$_4$: let the angle of the region run from $\pi-x$ to $\pi+x$. The derivative of the bracket $B(x)$ is the sum of two terms, one for the wedge of angle $\pi+x$ and one for that of angle $\pi-x$, whose logarithms cancel. In the six cases that we computed it lies between $0.53$ and $0.64$. But it compares two surfaces, and we have no proof that it is positive.
+\item \emph{Neighbours above $180^\circ$.} Then one or two of the $x_j$ are negative, and so are their brackets, by \eqref{bracket} for the complements. The five brackets must be compared with each other. Proofs exist in special cases \cite[Section 11]{C3} and for small slopes.
+\item \emph{A circle that is not at one time.} Then $\Lam$ is not constant along the arc, and $F$ can change its sign more often.
+\item \emph{Edges} that turn and are not congruent; slopes equal to one; other states; $D\ge5$; and \eqref{cyc} for general regions. The theorems here are no evidence for the general case.
+\end{itemize}
+
+\section{The search for earlier work}\label{search}
+On 25 December 2026 we made a small search by general words. INSPIRE: titles on holographic entropy inequalities since October 2026, on extremal surfaces, corners, cusps, wedges, sectors and cones in connection with entropy since June or August 2026, and the $25$ newest titles each that cite \cite{W} and \cite{CD}. arXiv: the titles in hep-th of December 2026 and those in differential geometry of the last week, filtered by single words. DataCite: titles on holographic, covariant or extremal entropy and entanglement since 20 November 2026. GitHub: the repositories created since November 2026 that are found with the words holographic entropy ($26$), by description; issues and pull requests since November with the words holographic entropy inequality cyclic, by title ($11$; one of them is \cite{Ch}); and the names of the branches of \cite{MS}. We saw nothing on the cyclic inequality for wedges at different times beyond our own preprints, and nothing on the flux of a rotation field through extremal surfaces with corners. \emph{Gaps:} titles, few abstracts; no database of mathematics was searched for flux formulas or for Rad\'o's argument in hyperbolic space, where parts of Section~4 may well be known; Zenodo only through DataCite; other preprint servers not at all; the contents of the repositories were not read, and their pull requests and issues only as far as the word search shows them; \cite{MS} shows none. We are grateful for references.
+
+\section*{Programs}
+The repository \url{https://github.com/arhancanli/quantavane-hrt-five-wedges} contains two short programs. \texttt{half\_disc\_and\_corner.py} computes \eqref{limit} in two ways and tests Lemma~\ref{corner} for eight angles. \texttt{which\_inequalities.py} makes the test of Section~\ref{qseven}. Both contain controls that must fail. The two solvers of Section~\ref{numbers} are not in the repository; the numbers in that section can therefore not be checked with it.
+
+\section*{Statement on the use of artificial intelligence, and status}
+AI tools were used for assistance in all parts of this work: finding and writing the proofs, the programs, the literature search, the internal checks and the text. The author takes responsibility for the content. This is a preprint. It has not been peer reviewed, and nobody outside the project has checked it. The proofs have not been formalized in a proof assistant.
+
+{\small
+\begin{thebibliography}{99}\setlength{\itemsep}{1pt}
+\bibitem{An} M.~T.~Anderson, Complete minimal varieties in hyperbolic space, Invent.\ Math.\ 69 (1982) 477--494.
+\bibitem{BF} N.~Bao, C.~Ferko, Beyond strong subadditivity: holographic entropy inequalities along renormalization group flows, arXiv:2608.25287.
+\bibitem{BNOSSW} N.~Bao, S.~Nezami, H.~Ooguri, B.~Stoica, J.~Sully, M.~Walter, The holographic entropy cone, JHEP 09 (2015) 130, arXiv:1505.07839.
+\bibitem{BM} P.~Bueno, R.~C.~Myers, Corner contributions to holographic entanglement entropy, JHEP 08 (2015) 068, arXiv:1505.07842.
+\bibitem{BMW} P.~Bueno, R.~C.~Myers, W.~Witczak-Krempa, Universal corner entanglement from twist operators, JHEP 09 (2015) 091, arXiv:1507.06997.
+\bibitem{BW} P.~Bueno, W.~Witczak-Krempa, Bounds on corner entanglement in quantum critical states, Phys.\ Rev.\ B 93 (2016) 045131, arXiv:1511.04077.
+\bibitem{C1} A.~Canli, Holographic entropies of regions near a null plane violate a static entropy inequality, preprint, version 1.2 (2026), \url{https://github.com/arhancanli/quantavane-hrt-entropy-cone-violation}.
+\bibitem{C2} A.~Canli, Which static entropy inequalities fail for holographic entropies near a null plane?, preprint, version 1.3 (2026), \url{https://github.com/arhancanli/quantavane-hrt-inequality-map}.
+\bibitem{C3} A.~Canli, Cyclic holographic entropy inequalities in time-dependent states with the symmetry of a regular polygon, preprint, version 1.2 (2026), \url{https://github.com/arhancanli/quantavane-hrt-polygon-symmetry}.
+\bibitem{CH1} H.~Casini, M.~Huerta, Universal terms for the entanglement entropy in 2+1 dimensions, Nucl.\ Phys.\ B 764 (2007) 183--201, arXiv:hep-th/0606256.
+\bibitem{CH2} H.~Casini, M.~Huerta, Positivity, entanglement entropy, and minimal surfaces, JHEP 11 (2012) 087, arXiv:1203.4007.
+\bibitem{CHL} H.~Casini, M.~Huerta, L.~Leitao, Entanglement entropy for a Dirac fermion in three dimensions: vertex contribution, Nucl.\ Phys.\ B 814 (2009) 594, arXiv:0811.1968.
+\bibitem{Ch} T.~Chen, Lean 4 proof of the registered five-region cyclic HRT inequality for rotating (3,0) three-boundary AdS$_3$ wormholes, submission to problem PC-38 of the collection Physics Commons, 24 December 2026, \url{https://github.com/OpenRSI-Foundation/physics-commons/issues/6776}.
+\bibitem{CD} B.~Czech, X.~Dong, Holographic entropy cone with time dependence in two dimensions, JHEP 10 (2019) 177, arXiv:1905.03787.
+\bibitem{DF} N.~Drukker, V.~Forini, Generalized quark-antiquark potential at weak and strong coupling, JHEP 06 (2011) 131, arXiv:1105.5144.
+\bibitem{DGO} N.~Drukker, D.~J.~Gross, H.~Ooguri, Wilson loops and minimal surfaces, Phys.\ Rev.\ D 60 (1999) 125006, arXiv:hep-th/9904191.
+\bibitem{GGHH} B.~Grado-White, G.~Grimaldi, M.~Headrick, V.~E.~Hubeny, Testing holographic entropy inequalities in 2+1 dimensions, JHEP 01 (2025) 065, arXiv:2407.07165.
+\bibitem{GGHH2} B.~Grado-White, G.~Grimaldi, M.~Headrick, V.~E.~Hubeny, Minimax surfaces and the holographic entropy cone, JHEP 05 (2025) 104, arXiv:2502.09894.
+\bibitem{G} G.~Grimaldi, Constraining large $N$ CFTs from holographic entanglement, arXiv:2611.41674.
+\bibitem{GHH} G.~Grimaldi, M.~Headrick, V.~E.~Hubeny, A new characterization of the holographic entropy cone, SciPost Phys.\ 20 (2026) 122, arXiv:2508.21823.
+\bibitem{H} M.~Headrick, General properties of holographic entanglement entropy, JHEP 03 (2014) 085, arXiv:1312.6717.
+\bibitem{HL} R.~Hardt, F.-H.~Lin, Regularity at infinity for area-minimizing hypersurfaces in hyperbolic space, Invent.\ Math.\ 88 (1987) 217--224.
+\bibitem{HHM} P.~Hayden, M.~Headrick, A.~Maloney, Holographic mutual information is monogamous, Phys.\ Rev.\ D 87 (2013) 046003, arXiv:1107.2940.
+\bibitem{HHu} M.~Headrick, V.~E.~Hubeny, Covariant bit threads, JHEP 07 (2023) 180, arXiv:2208.10507.
+\bibitem{HT} M.~Headrick, T.~Takayanagi, A holographic proof of the strong subadditivity of entanglement entropy, Phys.\ Rev.\ D 76 (2007) 106013, arXiv:0704.3719.
+\bibitem{HiT} T.~Hirata, T.~Takayanagi, AdS/CFT and strong subadditivity of entanglement entropy, JHEP 02 (2007) 042, arXiv:hep-th/0608213.
+\bibitem{HRT} V.~E.~Hubeny, M.~Rangamani, T.~Takayanagi, A covariant holographic entanglement entropy proposal, JHEP 07 (2007) 062, arXiv:0705.0016.
+\bibitem{KKMS} N.~J.~Korevaar, R.~Kusner, W.~H.~Meeks, B.~Solomon, Constant mean curvature surfaces in hyperbolic space, Amer.\ J.\ Math.\ 114 (1992) 1--43.
+\bibitem{KKS} N.~J.~Korevaar, R.~Kusner, B.~Solomon, The structure of complete embedded surfaces with constant mean curvature, J.\ Differential Geom.\ 30 (1989) 465--503.
+\bibitem{LTW} F.~Labourie, J.~Toulisse, M.~Wolf, Plateau problems for maximal surfaces in pseudo-hyperbolic spaces, arXiv:2006.12190.
+\bibitem{LMW1} R.~A.~Lanzetta, I.~Moult, Y.~Wang, Eye-opening bounds on cusps, arXiv:2609.04302.
+\bibitem{LMW2} R.~A.~Lanzetta, I.~Moult, Y.~Wang, Cutting corners: exciting and magical bounds from the cusp bootstrap, arXiv:2609.04041.
+\bibitem{MS} A.~Mishra, A.~Senthilkumar, Covariant holographic entropy inequalities for vacuum rotating wormholes in 2+1 dimensions, draft and notes in the public repository \url{https://github.com/anshM123/MAJOR} (15 November to 2 December 2026).
+\bibitem{Ra} T.~Rad\'o, On the problem of Plateau, Ergebnisse der Mathematik und ihrer Grenzgebiete, Springer, Berlin, 1933.
+\bibitem{RT} S.~Ryu, T.~Takayanagi, Holographic derivation of entanglement entropy from AdS/CFT, Phys.\ Rev.\ Lett.\ 96 (2006) 181602, arXiv:hep-th/0603001.
+\bibitem{W} A.~C.~Wall, Maximin surfaces, and the strong subadditivity of the covariant holographic entanglement entropy, Class.\ Quantum Grav.\ 31 (2014) 225007, arXiv:1211.3494.
+\end{thebibliography}}
+\end{document}

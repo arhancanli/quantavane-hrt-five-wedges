@@ -1,0 +1,9 @@
+ok      C5 is the sum of the five brackets, exactly, for 12 angle vectors
+ok      no neighbours above 180 degrees: all five brackets are among the laws (6 of 6 vectors)
+ok      C5 does not follow from SSA and MMI alone
+ok      neighbours above 180 degrees: C5 does not follow (6 of 6 vectors)
+ok      Q_E does not follow (144 of 144: 12 cyclic orders, 12 angle vectors)
+ok      Q_7 does not follow (144 of 144: 12 cyclic orders, 12 angle vectors)
+ok      control: no list is found for C5 at allowed angles
+ok      control: with only half of x/pi in the brackets C5 does not follow at allowed angles
+RESULT ALL CHECKS PASSED
