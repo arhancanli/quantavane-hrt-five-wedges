@@ -1,6 +1,6 @@
 # The cyclic entropy inequality for five wedges of a disc at different times: a conditional proof
 
-**Arhan Canli** (Quantavane). Preprint, version 3.0, 26 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
+**Arhan Canli** (Quantavane). Preprint, version 4.0, 26 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
 
 ## The question, and whose it is
 In a static holographic state the entropies of five regions obey the cyclic inequality
@@ -23,6 +23,8 @@ The main results have different status.
 | **Theorem 2** | The disc with general times, slopes less than one, no two neighbouring wedges with more than 180 degrees together, for example five equal wedges: the cyclic inequality with strict sign. | **conditional**, hypotheses (A), (B), (C) below; unchanged from version 1.0 |
 | **Theorem G** | If all times are zero, the hypotheses of Theorem 2 hold, for every angle and every cone parameter 0 < s <= 1, with (B) in an integrated form. The finite part of the area is concave in s. | proved; the inequality itself was known for times zero |
 | **Theorem H, Corollary I** | The disc with general times and *small* slopes, no two neighbouring wedges with more than 180 degrees together: for extremal surfaces the left side of the cyclic inequality exceeds the right side by at least c π. One bound on the slope and one c > 0 serve all angles. | proved, without hypotheses; the bound on the slope is not explicit |
+| **Theorem K** | The disc with general times, *all slopes less than one*, no two neighbouring wedges with more than 180 degrees together, at every cutoff by a tube around the axis: extremal discs exist and are spacelike, and the cyclic inequality with strict sign holds for J, the **least area among extremal discs**. | proved, without (A), (B), (C); **not a statement on entropies**: J is at least the entropy, and equality for the three-wedge regions is not known |
+| **Corollary L** | The same inequality for maximin areas at this cutoff. | conditional: (H) the maximin area of each three-wedge region is the area of an extremal disc |
 | **Proposition 8** | The same as Theorem 2 for equal wedges whose edges are congruent curves that turn with the radius. | conditional, one more hypothesis |
 
 Theorem 2 is a statement on two radii: for a wedge Y of angle 180° − x, 0 < x < 180°, with any such times on its two radii,
@@ -42,6 +44,13 @@ Open the angle of the larger region step by step. This leads to spaces K_s, 0 < 
 
 We prove these hypotheses only if all times are zero (Theorem G), with (B) in the integrated form that the proof uses. For times that are not all zero they are open for s < 1. Wall's theorem on maximin surfaces does not give them.
 
+### All slopes below one: discs
+Theorem K replaces the entropy by J, the least area among extremal *discs* with the same edge, where the edges lie on a tube around the axis as a cutoff. For a wedge Y of angle 180° − x with any times on its radii whose slope, measured between any two points of the edge, is below one,
+
+    J(disc without Y)  >  J(Y) + (x / 180°) S(disc).
+
+There is no hypothesis on surfaces. In return this is not yet an inequality for entropies. J is at least the entropy. For the small region this is the direction that one needs, for the large region it is not. Missing are (H), that the entropy of the large region is the area of an extremal disc at all, and the limit in which the cutoff is removed. (H) could fail in three ways: a surface with handles, a disc that is not extremal, or a gap between the maximin area and J. The discs are not shown to be embedded, to lie on a slice or to be unique. The cutoff takes a small disc around the centre away from the two-wedge regions and leaves it in the three-wedge regions.
+
 ### Small slopes
 *Slope at most κ* means |f(p) − f(q)| <= κ |p − q| for all pairs of points p, q on the edge of a wedge, with the straight distance, also for p and q on different radii. If the two radii of a wedge Y of angle 180° − x satisfy this with a small number κ, then
 
@@ -58,6 +67,8 @@ with the same κ and c > 0 for all 0 < x < 180°. The surfaces exist and are the
 
 *Small slopes.* The angle that the large region has in excess is again inserted as a strip. Its price is larger than that of the hemisphere by an amount proportional to x, and the times cost less than that in proportion to x.
 
+*Discs.* For a fixed map of a disc into space the energy has exactly one maximum over the times; this maximum is then minimized over the maps. For slopes below one it controls the energy of the map in space, so a least disc exists. The method is due to C. Greco for fixed boundary values. Light cones show that no tangent plane is light-like.
+
 *General times.* If the larger region is opened by a small angle, its area grows by the flux of the rotation field through a section of its surface. The difference to the flux of the hemisphere has a potential on the surface which has no critical point away from the axis, by an argument with light cones and nodal domains. Counting the components of the sets where the potential is large gives the sign. No surfaces of different regions are cut with each other.
 
 ## What was known before from our side
@@ -68,16 +79,19 @@ The cones for rays in a spacelike plane are due to N. Drukker, D. J. Gross and H
 
 Theorem G rests on the solution of the Jenkins-Serrin problem for graphs along a Killing field by A. Del Prete, J. M. Manzano and B. Nelli ([arXiv:2306.12195](https://arxiv.org/abs/2306.12195), Theorem 6.4), and Theorems G and H on the regularity theorems of R. Hardt and F.-H. Lin and of Y. Tonegawa at the edge.
 
+The functional behind Theorem K, a maximum over times and then a minimum over maps of a disc, is due to C. Greco ([Ann. Inst. H. Poincaré 10 (1993) 239-252](https://www.numdam.org/item/AIHPC_1993__10_2_239_0/)), who solved the Dirichlet problem for harmonic maps into a product of the sphere and a time axis with it. N. Quien treated Plateau's problem in Minkowski space (Analysis 5 (1985) 43-60); we could not open that paper. That entropies are minimax values is in work of A. C. Wall, of M. Headrick and V. E. Hubeny ([arXiv:2208.10507](https://arxiv.org/abs/2208.10507)) and of B. Grado-White, G. Grimaldi, M. Headrick and V. E. Hubeny ([arXiv:2502.09894](https://arxiv.org/abs/2502.09894)).
+
 Maximin areas are due to A. C. Wall ([arXiv:1211.3494](https://arxiv.org/abs/1211.3494)). Cutting and folding at a mirror was used in static states by M. Headrick ([arXiv:1312.6717](https://arxiv.org/abs/1312.6717)) and by H. Casini and M. Huerta ([arXiv:1203.4007](https://arxiv.org/abs/1203.4007)).
 
 ## What is not shown
-- Hypothesis (T), and the hypotheses (A), (B), (C) of Theorem 2 if the times are not all zero. So all slopes below one are open without hypotheses.
+- Hypothesis (T), and the hypotheses (A), (B), (C) of Theorem 2 if the times are not all zero. So for entropies all slopes below one are open without hypotheses.
+- That J in Theorem K is the entropy of the three-wedge regions, hypothesis (H), and the limit of Theorem K when the cutoff is removed.
 - Any value for the bound on the slope in Theorem H.
 - That maximin areas with a cutoff are areas of extremal surfaces, and that the sign in Theorem D is strict.
-- Five equal wedges at different times without hypotheses, beyond small slopes and what a symmetry of the disc makes of them (Section 11).
+- Five equal wedges at different times without hypotheses, beyond small slopes and what a symmetry of the disc makes of them (Section 12).
 - Two neighbours above 180 degrees in general, a circle that is not at one time, other states, general regions.
 - The two static inequalities that fail near a null plane are not proved by these arguments. Section 7 shows where the proof of Theorem 2 stops, and a program checks this in fractions for 12 choices of the angles.
-- The numerical tests of Section 6 have no error bounds. Those on the disc concern AdS4 only (s = 1). For edges that turn 27 of 30 cases were solved, on two meshes; the other three failed for a reason that lies in the solver. The values of the bracket B in the table for the disc change by less than 0.001 with the cutoff and the mesh; those of versions 1.0 and 2.0 were too small by up to 0.005. A second solver confirms the sign, and is one to two per cent off for large slopes because its mesh is coarse. That solver and the program for edges that turn are not in this repository. No program tests Theorems G and H.
+- The numerical tests of Section 6 have no error bounds. Those on the disc concern AdS4 only (s = 1). For edges that turn 27 of 30 cases were solved, on two meshes; the other three failed for a reason that lies in the solver. The values of the bracket B in the table for the disc change by less than 0.001 with the cutoff and the mesh; those of versions 1.0 and 2.0 were too small by up to 0.005. A second solver confirms the sign, and is one to two per cent off for large slopes because its mesh is coarse. That solver and the program for edges that turn are not in this repository. No program tests Theorems G, H and K. The step that gives the sign in Theorem K (Proposition P) has no numerical test for different times.
 
 ## Programs
 Python 3.9 or newer with `numpy` and `scipy`. All seven contain controls that must be noticed. All except the last one use floating point without error bounds.
@@ -101,9 +115,10 @@ Python 3.9 or newer with `numpy` and `scipy`. All seven contain controls that mu
     ./run_and_check.sh python3 which_inequalities.py
 
 ## Status
-Not peer reviewed, and nobody outside the project has checked it. The proofs have not been formalized in a proof assistant. The search for earlier work was small; Section 12 of the paper says where we looked and where not. We are grateful for references. AI tools were used for assistance in all parts of this work: finding and writing the proofs, the programs, the literature search, the internal checks and the text. The author takes responsibility for the content.
+Not peer reviewed, and nobody outside the project has checked it. The proofs have not been formalized in a proof assistant. The search for earlier work was small; Section 13 of the paper says where we looked and where not. We are grateful for references. AI tools were used for assistance in all parts of this work: finding and writing the proofs, the programs, the literature search, the internal checks and the text. The author takes responsibility for the content.
 
 ## Changes
+**4.0** (26 December 2026). Theorem K and Corollary L in the new Section 11: all slopes below one without the hypotheses (A), (B), (C), for the least area among extremal discs at a cutoff, not for entropies. Correction: version 3.0 said in Section 6 that the values of a program that is not used contradicted the known bracket. This reason was wrong; the values are compatible with what is proved. The program is still not used, for other reasons, which Section 6 now gives. No theorem and no number is affected. Theorems, lemmas and equations keep their numbers; the old Sections 11 and 12 are now 12 and 13.  
 **3.0** (26 December 2026). Theorem G: the hypotheses of Theorem 2 hold if all times are zero; version 2.0 said that they are proved for no choice of the times. Theorem H and Corollary I: small slopes without hypotheses, with one bound for all angles. The value 0.0932 in Section 6 is confirmed by an independent program, and two programs for the disc are added. Correction: in the table for the disc the numbers B were too small by up to 0.005, because the cutoff was too large; no theorem uses them. Theorems, lemmas and equations keep their numbers; the old Sections 9 and 10 are now 11 and 12.
 **2.0** (25 December 2026). Theorem 1: version 1.0 assumed that the surfaces exist and obey strong subadditivity; both are now proved, the sign is strict, and the remaining hypothesis (T) is stated. It was used in version 1.0 without being named. Section 8 on maximin areas and three programs are added. Theorem 2 is unchanged. Theorems, lemmas and equations of version 1.0 keep their numbers; the old Sections 8 and 9 are now 9 and 10.
 **1.0** (25 December 2026).
