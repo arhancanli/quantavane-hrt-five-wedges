@@ -1,0 +1,20 @@
+half angle 90, c = 0.35, mesh  20: exc 0.23958  height on the axis 0.00000  Newton residual 5e-17
+half angle 90, c = 0.35, mesh  40: exc 0.25546  height on the axis 0.00000  Newton residual 1e-23
+half angle 90, c = 0.35, mesh  80: exc 0.26091  height on the axis 0.00000  Newton residual 9e-22
+half angle 90, c = 0.35, mesh 160: exc 0.26285  height on the axis 0.00000  Newton residual 5e-20
+half disc: exact value 0.26371, errors 0.0241 0.0082 0.0028 0.0009, quotients 2.93 2.95 3.26
+ok      half disc: the error is below 0.0010 on the last mesh and falls by more than 2.5 at each halving
+half angle 108, c = 0.35, mesh  20: exc 0.09317  height on the axis 0.44620  Newton residual 4e-15
+half angle 108, c = 0.35, mesh  40: exc 0.09319  height on the axis 0.44489  Newton residual 9e-24
+half angle 108, c = 0.35, mesh  80: exc 0.09321  height on the axis 0.44491  Newton residual 8e-22
+half angle 108, c = 0.35, mesh 160: exc 0.09322  height on the axis 0.44488  Newton residual 3e-20
+half angle 108, c = 0.5, mesh  20: exc 0.09468  height on the axis 0.44351  Newton residual 4e-21
+half angle 108, c = 0.5, mesh  40: exc 0.09367  height on the axis 0.44481  Newton residual 3e-17
+half angle 108, c = 0.5, mesh  80: exc 0.09336  height on the axis 0.44478  Newton residual 7e-22
+half angle 108, c = 0.5, mesh 160: exc 0.09326  height on the axis 0.44489  Newton residual 4e-20
+ok      wedge of 144 degrees: exc = 0.0932 +- 0.0002 from two base points
+ok      wedge of 144 degrees: the axis is crossed at the height 0.445 +- 0.001
+ok      all Newton iterations converged
+ok      control: with a wrong weight in the functional the half disc gives 0.2985, and this is noticed
+ok      control: the coarsest mesh is not good enough for the half disc
+RESULT ALL CHECKS PASSED
