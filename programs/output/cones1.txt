@@ -1,0 +1,14 @@
+J(0+) = 1.000020, slope there 1.9861; c from -7.18e+06 to 0.997605
+ok      (C2): J increases, is concave, J < 1 + 2A
+ok      c increases with A, and so do both right-hand sides of (C3)
+ok      control: 1 + 2.4 A in the place of J breaks the law on the left near A = 0
+derivative of (1-c)W' at c = -1: -0.055154, exact value (1/3 - 5/pi^2)/pi = -0.055154
+ok      the law on the left is strict at c = -1
+c from both programs: differences 2.0e-13 (|c| < 1), relative 5.5e-11 (c < -1)
+ok      both programs give the same c
+(C3) against differences of the area: relative 3.6e-06; W(-1) = -1.7e-06
+ok      (C3)
+150 random sets of four rays, 100 of them with some c < -1; least -P.Q for pairs that do not cross: 1.007571
+ok      cones over pairs that do not cross are spacelike to each other (Lemma C)
+ok      control: for pairs that cross this fails, -P.Q <= 1.001 in all sets (least 0.846)
+RESULT ALL CHECKS PASSED

@@ -1,0 +1,17 @@
+six rays at equal angles, unit vectors (tan tau, e^(i phi)/cos tau) with tau = +d, -d, ...; neighbours become light-like at d = 30 degrees
+  d =  0.0   q = 1.4112
+  d =  5.0   q = 1.4219
+  d = 10.0   q = 1.4595
+  d = 15.0   q = 1.5456
+  d = 20.0   q = 1.7429
+  d = 25.0   q = 2.3067
+  d = 28.0   q = 3.5696
+  d = 29.5   q = 7.1330
+ok      at one time q = -W(60 degrees) - 2 W(120 degrees)
+ok      q > 0 in all eight cases
+random arrangements: 1068; least q 0.0243; least difference in (2) for the rays 0,1,2,3: 0.0227; two interpolations differ in q by at most 3.3e-05
+ok      q > 0 in all random arrangements
+ok      strong subadditivity is strict for the four rays tested
+ok      the interpolation error is smaller than the least q
+ok      control: the pair function -|1 + c|, which violates (C4), gives q < 0 in some arrangements (35)
+RESULT ALL CHECKS PASSED
