@@ -15,7 +15,7 @@ env:
 jobs:
   programs:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -30,5 +30,9 @@ jobs:
         run: ./run_and_check.sh python3 cones1.py
       - name: Exact half-disc and corners, with controls
         run: ./run_and_check.sh python3 half_disc_and_corner.py
+      - name: The table for the disc at different times, with controls
+        run: ./run_and_check.sh python3 disc_table.py
+      - name: The value 0.0932 by an independent program, with an exact control
+        run: ./run_and_check.sh python3 disc_static_check.py
       - name: What the brackets imply, in fractions, with controls
         run: ./run_and_check.sh python3 which_inequalities.py

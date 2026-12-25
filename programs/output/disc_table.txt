@@ -1,0 +1,35 @@
+B for the cut-offs 0.05, 0.025, 0.0125, 0.00625
+144 degrees, times   0,   0, slope 0.00, fine:  B = 0.33333 0.33346 0.33346 0.33346  crossings 1  Lambda(arc)-Lambda(p1) = 0.0932 and 0.0932  height 0.4449   t = 5 s
+144 degrees, times   0,   0, slope 0.00, mid :  B = 0.33333 0.33346 0.33346 0.33380  crossings 1  Lambda(arc)-Lambda(p1) = 0.0932 and 0.0932  height 0.4450   t = 5 s
+ok      the line of the table: B = 0.333, difference 0.093, one crossing
+ok      the neighbouring cut-offs change B by less than 0.001, the other mesh by less than 0.0003
+144 degrees, times  T1,  T1, slope 0.93, fine:  B = 0.33701 0.33729 0.33731 0.33732  crossings 1  Lambda(arc)-Lambda(p1) = 0.0943 and 0.0943  height 0.4415   t = 22 s
+144 degrees, times  T1,  T1, slope 0.93, mid :  B = 0.33701 0.33727 0.33724 0.33739  crossings 1  Lambda(arc)-Lambda(p1) = 0.0943 and 0.0943  height 0.4416   t = 22 s
+ok      the line of the table: B = 0.337, difference 0.094, one crossing
+ok      the neighbouring cut-offs change B by less than 0.001, the other mesh by less than 0.0003
+144 degrees, times  T3, -T3, slope 0.93, fine:  B = 0.40213 0.40580 0.40672 0.40697  crossings 1  Lambda(arc)-Lambda(p1) = 0.0951 and 0.0951  height 0.4622   t = 37 s
+144 degrees, times  T3, -T3, slope 0.93, mid :  B = 0.40213 0.40579 0.40670 0.40719  crossings 1  Lambda(arc)-Lambda(p1) = 0.0952 and 0.0951  height 0.4622   t = 37 s
+ok      the line of the table: B = 0.407, difference 0.095, one crossing
+ok      the neighbouring cut-offs change B by less than 0.001, the other mesh by less than 0.0003
+144 degrees, times  T3, -T2, slope 0.93, fine:  B = 0.37861 0.38167 0.38253 0.38278  crossings 1  Lambda(arc)-Lambda(p1) = 0.0934 and 0.0934  height 0.4588   t = 50 s
+144 degrees, times  T3, -T2, slope 0.93, mid :  B = 0.37861 0.38166 0.38252 0.38306  crossings 1  Lambda(arc)-Lambda(p1) = 0.0934 and 0.0933  height 0.4589   t = 50 s
+ok      the line of the table: B = 0.383, difference 0.093, one crossing
+ok      the neighbouring cut-offs change B by less than 0.001, the other mesh by less than 0.0003
+170 degrees, times  T1, -T2, slope 0.93, fine:  B = 0.09648 0.09670 0.09674 0.09675  crossings 1  Lambda(arc)-Lambda(p1) = 0.1882 and 0.1882  height 0.2399   t = 65 s
+170 degrees, times  T1, -T2, slope 0.93, mid :  B = 0.09647 0.09669 0.09673 0.09680  crossings 1  Lambda(arc)-Lambda(p1) = 0.1882 and 0.1883  height 0.2399   t = 65 s
+ok      the line of the table: B = 0.097, difference 0.188, one crossing
+ok      the neighbouring cut-offs change B by less than 0.001, the other mesh by less than 0.0003
+ 60 degrees, times  T1, -T2, slope 0.93, fine:  B = 1.33859 1.33928 1.33939 1.33941  crossings 1  Lambda(arc)-Lambda(p1) = 0.0062 and 0.0062  height 0.8373   t = 89 s
+ 60 degrees, times  T1, -T2, slope 0.93, mid :  B = 1.33858 1.33924 1.33935 1.34113  crossings 1  Lambda(arc)-Lambda(p1) = 0.0062 and 0.0062  height 0.8374   t = 89 s
+ok      the line of the table: B = 1.339, difference 0.006, one crossing
+ok      the neighbouring cut-offs change B by less than 0.001, the other mesh by less than 0.0003
+ok      times zero: the values at 60, 100, 144 degrees extrapolate to the slope 0.5277 at x = 0, exact 0.5274
+ok      times zero, 144 degrees: the difference is 0.0932 on both paths, and the height 0.445
+144 degrees, oscillating time, slope 0.8, coarse mesh:  B = 0.25930 0.26151 0.26131 0.26182  crossings 1  Lambda(arc)-Lambda(p1) = 0.0934 and 0.0931  height 0.4461
+144 degrees, oscillating time, slope 0.8, fine mesh:  B = 0.33935 0.33952 0.33943 0.33942  crossings 1  Lambda(arc)-Lambda(p1) = 0.0934 and 0.0934  height 0.4455
+ 60 degrees, times T1, -T2, coarse mesh:  B = 1.33700 1.33696 1.33690 1.34030  crossings 1  Lambda(arc)-Lambda(p1) = 0.0062 and 0.0059  height 0.8379
+ok      control: the coarse mesh, which gave 1.3370 in version 2.0, is noticed
+ok      control: the cut-off 0.05, which gave 0.4021 in version 2.0, is noticed
+ok      control: without the term 2x the bracket has the wrong sign
+ok      control: an exact slope that is wrong by two per cent would be noticed
+RESULT ALL CHECKS PASSED
